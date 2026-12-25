@@ -1,0 +1,133 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#090d18">
+  <meta name="description" content="Lakshay Khurana — B.Tech CSE (AI/ML) student, Python backend developer in progress, and AI video creator.">
+  <title>Lakshay Khurana | Developer & Creator</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Mono:wght@400;500&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <style>
+    :root{--bg:#090d18;--panel:#101727;--panel2:#131e31;--text:#edf3ff;--muted:#9ba9c0;--line:#25324a;--cyan:#68e1e8;--violet:#a78bfa;--green:#8be0b2;--max:1160px}
+    *{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:radial-gradient(ellipse at 80% 0%,#172441 0,transparent 38%),var(--bg);color:var(--text);font-family:Manrope,system-ui,sans-serif;line-height:1.65}a{color:inherit;text-decoration:none}.skip-link{position:absolute;left:12px;top:-60px;z-index:20;padding:10px 14px;background:var(--cyan);color:#07111b;border-radius:8px;font-weight:800}.skip-link:focus{top:12px}a:focus-visible,button:focus-visible{outline:3px solid var(--cyan);outline-offset:4px}.wrap{width:min(var(--max),calc(100% - 44px));margin:auto}
+    .nav{height:76px;display:flex;align-items:center;justify-content:space-between;border-bottom:1px solid #ffffff12}.brand{font-weight:800;letter-spacing:-.04em;font-size:1.15rem}.brand span{color:var(--cyan)}.navlinks{display:flex;gap:27px;color:var(--muted);font-size:.88rem}.navlinks a:hover,.textlink:hover{color:var(--cyan)}.menu{display:none;background:none;border:1px solid var(--line);color:var(--text);padding:8px 12px;border-radius:10px}
+    .hero{min-height:690px;display:grid;grid-template-columns:1.25fr .75fr;align-items:center;gap:60px;padding:85px 0 95px}.eyebrow,.kicker{font:500 .76rem 'DM Mono',monospace;letter-spacing:.12em;text-transform:uppercase;color:var(--cyan)}h1{font-size:clamp(3.2rem,7vw,6.2rem);line-height:.99;letter-spacing:-.075em;margin:22px 0 24px}.gradient{background:linear-gradient(100deg,var(--cyan),#b4a0ff 75%);-webkit-background-clip:text;background-clip:text;color:transparent}.lead{max-width:660px;color:#b5c2d6;font-size:1.08rem}.actions{display:flex;gap:13px;flex-wrap:wrap;margin-top:32px}.btn{display:inline-flex;align-items:center;gap:9px;padding:13px 19px;border-radius:12px;font-weight:800;font-size:.9rem;border:1px solid var(--line);transition:.2s}.btn.primary{background:var(--cyan);color:#07111b;border-color:var(--cyan)}.btn:hover{transform:translateY(-3px)}.btn.secondary:hover{border-color:var(--cyan);color:var(--cyan)}
+    .hero-card{position:relative;padding:27px;border:1px solid #34435f;background:linear-gradient(145deg,#18263d,#0e1728);border-radius:24px;box-shadow:0 28px 90px #0005;overflow:hidden}.hero-card:before{content:"";position:absolute;width:220px;height:220px;border-radius:50%;background:#68e1e822;filter:blur(50px);right:-60px;top:-70px}.terminal{position:relative;font: .82rem 'DM Mono',monospace;color:#b6c5dc}.terminal-top{display:flex;gap:7px;padding-bottom:18px;border-bottom:1px solid var(--line);margin-bottom:22px}.dot{width:9px;height:9px;border-radius:50%;background:#f38c8c}.dot:nth-child(2){background:#f3cf7b}.dot:nth-child(3){background:#7dd9a8}.code-line{margin:13px 0;white-space:normal}.code-line .key{color:var(--violet)}.code-line .val{color:var(--green)}.status{display:inline-flex;align-items:center;gap:8px;margin-top:24px;padding:8px 12px;border-radius:30px;background:#8be0b21a;color:var(--green);font: .72rem 'DM Mono',monospace}.pulse{width:7px;height:7px;background:var(--green);border-radius:50%;box-shadow:0 0 0 5px #8be0b222}
+    section{padding:86px 0;border-top:1px solid #ffffff0d}.section-head{display:flex;justify-content:space-between;align-items:end;gap:20px;margin-bottom:34px}.section-head h2{font-size:clamp(2rem,4vw,3.1rem);letter-spacing:-.06em;line-height:1.1;margin:9px 0 0}.section-head p{max-width:440px;color:var(--muted);margin:0}.about-grid{display:grid;grid-template-columns:1.1fr .9fr;gap:25px}.panel{background:linear-gradient(145deg,#121d30,#0e1625);border:1px solid var(--line);border-radius:20px;padding:27px}.panel p{color:var(--muted)}.stats{display:grid;grid-template-columns:1fr 1fr;gap:13px}.stat{padding:20px;border:1px solid var(--line);border-radius:16px;background:#ffffff05}.stat strong{display:block;font-size:1.8rem;letter-spacing:-.05em}.stat span{color:var(--muted);font-size:.82rem}
+    .cards{display:grid;grid-template-columns:repeat(3,1fr);gap:17px}.card{padding:23px;border-radius:18px;border:1px solid var(--line);background:linear-gradient(145deg,#121d30,#0d1523);min-height:220px;display:flex;flex-direction:column;transition:.25s}.card:hover{transform:translateY(-5px);border-color:#68e1e866}.card-icon{font-size:1.45rem;margin-bottom:17px}.card h3{margin:0 0 9px;font-size:1.1rem}.card p{color:var(--muted);font-size:.9rem;margin:0 0 18px}.tags{display:flex;flex-wrap:wrap;gap:7px;margin-top:auto}.tag{font: .68rem 'DM Mono',monospace;padding:5px 8px;border:1px solid #34425a;border-radius:7px;color:#c1cee2}
+    .project-card{min-height:270px}.project-card .state{font: .68rem 'DM Mono',monospace;color:var(--cyan);text-transform:uppercase;letter-spacing:.08em;margin-bottom:12px}.project-card .more{margin-top:auto;color:var(--cyan);font-size:.85rem}
+    .timeline{display:grid;grid-template-columns:1fr 1fr;gap:17px}.role{padding:23px;border-left:2px solid var(--cyan);background:#ffffff05;border-radius:0 15px 15px 0}.role .date{font: .72rem 'DM Mono',monospace;color:var(--cyan)}.role h3{margin:7px 0 4px}.role p{margin:0;color:var(--muted);font-size:.9rem}
+    .skill-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:14px}.skill{padding:19px;border:1px solid var(--line);border-radius:15px;background:#ffffff05}.skill h3{font-size:.95rem;margin:0 0 12px}.skill p{font-size:.82rem;color:var(--muted);margin:0}
+    .contact{display:grid;grid-template-columns:1fr 1fr;gap:35px;align-items:center}.contact h2{font-size:clamp(2.4rem,5vw,4rem);letter-spacing:-.07em;line-height:1.03;margin:12px 0}.contact p{color:var(--muted)}.contact-links{display:grid;gap:12px}.contact-link{padding:17px 19px;border:1px solid var(--line);border-radius:13px;display:flex;justify-content:space-between;align-items:center;background:#ffffff05}.contact-link:hover{border-color:var(--cyan);color:var(--cyan)}footer{padding:26px 0;border-top:1px solid #ffffff12;color:var(--muted);font-size:.8rem;display:flex;justify-content:space-between;gap:15px}.small{font-size:.78rem;color:var(--muted)}.reveal{opacity:0;transform:translateY(18px);transition:.7s}.reveal.visible{opacity:1;transform:none}
+    @media(max-width:850px){.hero{grid-template-columns:1fr;gap:35px;padding-top:65px;min-height:auto}.hero-card{max-width:560px}.about-grid,.contact{grid-template-columns:1fr}.cards{grid-template-columns:repeat(2,1fr)}.skill-grid{grid-template-columns:repeat(2,1fr)}.section-head{align-items:start;flex-direction:column}}
+    @media(max-width:560px){.wrap{width:min(100% - 30px,var(--max))}.nav{height:66px}.menu{display:block}.navlinks{display:none;position:absolute;z-index:5;top:66px;left:0;right:0;padding:18px 22px;background:#101827;border-bottom:1px solid var(--line);flex-direction:column;gap:14px}.navlinks.open{display:flex}.hero{padding:55px 0 70px}h1{font-size:3.45rem}.cards,.timeline{grid-template-columns:1fr}.skill-grid{grid-template-columns:1fr 1fr}.panel{padding:21px}section{padding:67px 0}footer{flex-direction:column}}
+    @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}.reveal{opacity:1;transform:none;transition:none}.btn,.card{transition:none}}
+  </style>
+</head>
+<body>
+<a class="skip-link" href="#main-content">Skip to content</a>
+<header class="wrap nav">
+  <a class="brand" href="#home">LK<span>.</span></a>
+  <button class="menu" id="menuBtn" aria-label="Toggle navigation" aria-controls="navLinks" aria-expanded="false">Menu</button>
+  <nav class="navlinks" id="navLinks" aria-label="Primary navigation">
+    <a href="#about">About</a><a href="#skills">Skills</a><a href="#projects">Projects</a><a href="#experience">Experience</a><a href="#contact">Contact</a>
+  </nav>
+</header>
+<main id="main-content">
+  <div class="wrap hero" id="home">
+    <div>
+      <div class="eyebrow">B.Tech CSE (AI/ML) · Developer · Creator</div>
+      <h1>Building with<br><span class="gradient">code & creativity.</span></h1>
+      <p class="lead">I'm Lakshay Khurana — a computer science student exploring Python backend development, AI-powered systems, and digital content creation. I enjoy turning ideas into useful products and stories.</p>
+      <div class="actions">
+        <a class="btn primary" href="#projects">Explore my work <span>↗</span></a>
+        <a class="btn secondary" href="#contact">Let's connect</a>
+      </div>
+      <div class="small" style="margin-top:20px">Based in Roorkee, Uttarakhand, India</div>
+    </div>
+    <div class="hero-card">
+      <div class="terminal">
+        <div class="terminal-top"><i class="dot"></i><i class="dot"></i><i class="dot"></i><span style="margin-left:auto">lakshay.py</span></div>
+        <div class="code-line"><span class="key">class</span> LakshayKhurana:</div>
+        <div class="code-line">&nbsp;&nbsp;focus = <span class="val">["Python", "FastAPI", "AI/ML"]</span></div>
+        <div class="code-line">&nbsp;&nbsp;also = <span class="val">["Content", "Video", "Learning"]</span></div>
+        <div class="code-line">&nbsp;&nbsp;mindset = <span class="val">"Build. Learn. Improve."</span></div>
+        <div class="code-line" style="margin-top:24px"><span class="key">def</span> next_step():</div>
+        <div class="code-line">&nbsp;&nbsp;<span class="key">return</span> <span class="val">"Something better."</span></div>
+        <div class="status"><i class="pulse"></i> OPEN TO LEARNING & OPPORTUNITIES</div>
+      </div>
+    </div>
+  </div>
+
+  <section id="about"><div class="wrap reveal">
+    <div class="section-head"><div><div class="kicker">01 / About</div><h2>A little about me.</h2></div><p>Curiosity drives my work — from backend APIs and AI concepts to short-form videos that reach real audiences.</p></div>
+    <div class="about-grid">
+      <div class="panel"><h3>Developer mindset. Creator energy.</h3><p>I'm pursuing a B.Tech in Computer Science with a focus on AI & Machine Learning. Currently, I'm strengthening my Python backend skills and learning to build APIs with FastAPI. Alongside tech, I create short-form content and experiment with AI-assisted video workflows.</p><p>My goal is to grow into a dependable software developer who can understand problems, build clean solutions, and keep learning as technology evolves.</p></div>
+      <div class="stats">
+        <div class="stat"><strong>Creator</strong><span>Short-form video & digital content</span></div>
+        <div class="stat"><strong>AI/ML</strong><span>Academic focus</span></div>
+        <div class="stat"><strong>Python</strong><span>Backend learning path</span></div>
+        <div class="stat"><strong>∞</strong><span>Things still to build</span></div>
+      </div>
+    </div>
+    
+  </div></section>
+
+  <section id="skills"><div class="wrap reveal">
+    <div class="section-head"><div><div class="kicker">02 / Toolkit</div><h2>Skills I'm building.</h2></div><p>A practical mix of development fundamentals, AI interests, and creative production tools.</p></div>
+    <div class="skill-grid">
+      <div class="skill"><h3>Backend development</h3><p>Python · FastAPI · REST API concepts</p></div>
+      <div class="skill"><h3>AI & machine learning</h3><p>AI/ML fundamentals · NLP concepts · model integration exploration</p></div>
+      <div class="skill"><h3>Development tools</h3><p>Git · GitHub · VS Code · Windows / Linux basics</p></div>
+      <div class="skill"><h3>Creative production</h3><p>CapCut · DaVinci Resolve · Canva · HeyGen · ElevenLabs</p></div>
+    </div>
+  </div></section>
+
+  <section id="projects"><div class="wrap reveal">
+    <div class="section-head"><div><div class="kicker">03 / Selected work</div><h2>Projects & experiments.</h2></div><p>A few things I'm building or exploring. Project status is stated honestly — more demos and repositories will be added as they become public.</p></div>
+    <div class="cards">
+      <article class="card project-card"><div class="state">In progress · Backend</div><div class="card-icon">⌘</div><h3>CareerTrack API</h3><p>A FastAPI learning project exploring the foundations of a career and application tracking backend, including modular app structure and database integration.</p><div class="tags"><span class="tag">Python</span><span class="tag">FastAPI</span><span class="tag">REST</span></div></article>
+      <article class="card project-card"><div class="state">Concept / development plan</div><div class="card-icon">◈</div><h3>AI Content Safety Engine</h3><p>A planned content moderation system exploring text classification, threat signals, and an API layer for real-time safety checks.</p><div class="tags"><span class="tag">NLP</span><span class="tag">Transformers</span><span class="tag">FastAPI</span></div></article>
+      <article class="card project-card"><div class="state">Creator project</div><div class="card-icon">▶</div><h3>LifeXplain</h3><p>Short-form content experiments focused on storytelling, editing, audience retention, and AI-assisted creative workflows.</p><div class="tags"><span class="tag">Video editing</span><span class="tag">AI tools</span><span class="tag">Content</span></div></article>
+    </div>
+    <p class="small" style="margin-top:20px"><a href="https://github.com/lakshaykhurana1612-arch" target="_blank" rel="noopener noreferrer" style="color:var(--cyan);text-decoration:underline;text-underline-offset:4px">Browse my public GitHub repositories ↗</a> · Project-specific repository/demo links will be added once those projects are public.</p>
+  </div></section>
+
+  <section id="experience"><div class="wrap reveal">
+    <div class="section-head"><div><div class="kicker">04 / Experience</div><h2>Learning by doing.</h2></div><p>Early internship and creator experience that helped me explore technology, communication, and digital work.</p></div>
+    <div class="timeline">
+      <div class="role"><div class="date">INTERNSHIP</div><h3>InAmigos Foundation</h3><p>Internship experience in data analytics, with additional content-writing work. Add exact dates and certificate links before publishing.</p></div>
+      <div class="role"><div class="date">INTERNSHIP</div><h3>Digitize</h3><p>Social media internship experience, supporting content creation and social media activities. Add exact dates and certificate link before publishing.</p></div>
+      <div class="role"><div class="date">CREATOR</div><h3>LifeXplain</h3><p>Built short-form content workflows using editing and AI creative tools, with a focus on audience engagement.</p></div>
+      <div class="role"><div class="date">EDUCATION</div><h3>B.Tech — Computer Science (AI/ML)</h3><p>Currently pursuing a B.Tech with an academic focus on artificial intelligence and machine learning. Add the exact university name and expected graduation date after confirming the official details.</p></div>
+    </div>
+  </div></section>
+
+  <section id="contact"><div class="wrap reveal contact">
+    <div><div class="kicker">05 / Contact</div><h2>Have an idea?<br><span class="gradient">Let's build it.</span></h2><p>I'm open to connecting with developers, creators, recruiters, and people working on interesting projects.</p></div>
+    <div class="contact-links">
+      <a class="contact-link" href="https://github.com/lakshaykhurana1612-arch" target="_blank" rel="noopener noreferrer"><span>GitHub</span><span>↗</span></a>
+      <a class="contact-link" href="https://www.linkedin.com/in/lakshay-khurana-5a76102b4/" target="_blank" rel="noopener noreferrer"><span>LinkedIn</span><span>↗</span></a>
+      <div class="contact-link" aria-label="Email contact not yet configured"><span>Email <small class="small">(address to be added)</small></span><span>—</span></div>
+      <a class="contact-link" href="https://www.instagram.com/lifexplain.16/" target="_blank" rel="noopener noreferrer"><span>LifeXplain on Instagram</span><span>↗</span></a>
+      <div class="small">Before publishing: add your professional email, public project repository links, and LifeXplain YouTube link.</div>
+    </div>
+  </div></section>
+</main>
+<footer class="wrap"><span>© <span id="year"></span> Lakshay Khurana. Built with curiosity.</span><a href="#home">Back to top ↑</a></footer>
+<script>
+  document.getElementById('year').textContent = new Date().getFullYear();
+  const menuBtn = document.getElementById('menuBtn'), nav = document.getElementById('navLinks');
+  menuBtn.addEventListener('click', () => { const isOpen = nav.classList.toggle('open'); menuBtn.setAttribute('aria-expanded', String(isOpen)); });
+  nav.querySelectorAll('a').forEach(a => a.addEventListener('click', () => { nav.classList.remove('open'); menuBtn.setAttribute('aria-expanded', 'false'); }));
+  if ('IntersectionObserver' in window) {
+    const observer = new IntersectionObserver(entries => entries.forEach(entry => { if(entry.isIntersecting){entry.target.classList.add('visible');observer.unobserve(entry.target)}}), {threshold:.12});
+    document.querySelectorAll('.reveal').forEach(el => observer.observe(el));
+  } else {
+    document.querySelectorAll('.reveal').forEach(el => el.classList.add('visible'));
+  }
+</script>
+</body>
+</html>
